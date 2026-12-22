@@ -20,7 +20,8 @@ logger = logging.getLogger("vulnsentinel")
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     # Bootstrap convenience only; production schema changes require versioned migrations.
-    Base.metadata.create_all(bind=engine)
+    if settings.app_env == "development":
+        Base.metadata.create_all(bind=engine)
     logger.info("application_started", extra={"environment": settings.app_env})
     yield
 
