@@ -1,0 +1,2 @@
+Asset Ref,CVE,Score,KEV,Source,Open Date,Detect Date,Remediated Date,Fixed Date
+bulk-demo-001,CVE-2099-99001,7.8,true,synthetic-import,2026-12-10T00:00:00Z,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T00:00:00Z

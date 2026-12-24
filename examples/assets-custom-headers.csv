@@ -1,0 +1,2 @@
+Asset Ref,Host Name,Env,Asset Class,OS,Owner,Unit,Critical,External
+bulk-demo-001,bulk-demo-01,development,server,Debian 12,Platform Engineering,Engineering,3,false

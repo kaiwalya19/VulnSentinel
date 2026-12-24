@@ -1,0 +1,7 @@
+{$APP_DOMAIN} {
+    basic_auth {
+        {$APP_AUTH_USER} {$APP_AUTH_HASH}
+    }
+
+    reverse_proxy api:8000
+}
